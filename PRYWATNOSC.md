@@ -1,6 +1,6 @@
 # Polityka prywatności programu Poczta
 
-Obowiązuje od 24 grudnia 2026. English version below.
+Obowiązuje od 25 grudnia 2026. English version below.
 
 Poczta to klient poczty dla Windows. Działa na Twoim komputerze. Autor nie prowadzi żadnego serwera dla tego programu i nie dostaje Twoich wiadomości, haseł, kontaktów ani statystyk. W programie nie ma reklam ani śledzenia.
 
@@ -12,6 +12,7 @@ Poczta to klient poczty dla Windows. Działa na Twoim komputerze. Autor nie prow
 - **Microsoft**: logowanie do skrzynek Outlook i Hotmail, gdy je dodasz.
 - **KSeF (Ministerstwo Finansów)**: pobieranie Twoich faktur, gdy podasz token.
 - **GitHub**: sprawdzanie i pobieranie nowych wersji programu.
+- **Mozilla (twórca Firefoksa)**: pobranie słownika do tłumaczenia, gdy sam o to poprosisz. Tłumaczy Twój komputer; treść wiadomości nigdzie nie jest wysyłana.
 - **Obrazy z internetu w wiadomościach**: są zablokowane, dopóki nie zgodzisz się na ich pokazanie.
 
 ## Dane z konta Google
@@ -29,11 +30,11 @@ Korzystanie przez Pocztę z informacji otrzymanych z interfejsów API Google jes
 ## Co zostaje na Twoim komputerze
 
 - Hasła i klucze logowania: w Menedżerze poświadczeń Windows albo zaszyfrowane przez Windows dla Twojego konta.
-- Lista skrzynek, ustawienia i pamięć pobranych wiadomości: w folderze danych programu. Pamięć wiadomości nie jest szyfrowana przez program, więc chroni ją Twoje konto Windows.
+- Lista skrzynek, ustawienia i pamięć pobranych wiadomości: w folderze danych programu. Pamięć wiadomości, rachunki, szkice i reguły są zaszyfrowane przez Windows dla Twojego konta. Ustawienia i adresy osób, z którymi piszesz (do podpowiedzi), leżą obok bez szyfrowania.
 
 ## Jak usunąć dane
 
-- Odłączenie skrzynki w programie usuwa jej pamięć i klucze logowania z komputera. Wiadomości na serwerze zostają.
+- Odłączenie skrzynki w programie usuwa z komputera jej pamięć, klucze logowania, rachunki, szkice i reguły. Wiadomości na serwerze zostają.
 - Dostęp do konta Google cofniesz na <https://myaccount.google.com/permissions>.
 
 ## Kontakt i zmiany
@@ -44,7 +45,7 @@ Adres kontaktowy jest widoczny na ekranie zgody Google. Zmiany tej polityki poja
 
 # Privacy policy of Poczta
 
-Effective 24 December 2026.
+Effective 25 December 2026.
 
 Poczta is an email client for Windows. It runs on your computer. The author runs no server for it and does not receive your messages, passwords, contacts or usage data. The program has no ads and no tracking.
 
@@ -56,6 +57,7 @@ Poczta is an email client for Windows. It runs on your computer. The author runs
 - **Microsoft**: to sign in to Outlook and Hotmail mailboxes you add.
 - **KSeF (Polish Ministry of Finance)**: to fetch your invoices if you provide a token.
 - **GitHub**: to check for and download new versions.
+- **Mozilla (maker of Firefox)**: to download a translation dictionary when you ask for it. Translation runs on your computer; message content is never sent anywhere.
 - **Remote images in messages**: blocked until you agree to show them.
 
 ## Google account data
@@ -73,11 +75,11 @@ Poczta's use of information received from Google APIs adheres to the [Google API
 ## What stays on your computer
 
 - Passwords and sign-in keys: in Windows Credential Manager, or encrypted by Windows for your account.
-- Mailbox list, settings and the cache of downloaded messages: in the program's data folder. The program does not encrypt the message cache, so your Windows account protects it.
+- Mailbox list, settings and the cache of downloaded messages: in the program's data folder. The message cache, bills, drafts and rules are encrypted by Windows for your account. Settings and addresses of people you write to (for suggestions) are stored next to them unencrypted.
 
 ## How to delete data
 
-- Disconnecting a mailbox in the program removes its cache and sign-in keys from the computer. Messages on the server stay.
+- Disconnecting a mailbox in the program removes its cache, sign-in keys, bills, drafts and rules from the computer. Messages on the server stay.
 - You can revoke access to your Google account at <https://myaccount.google.com/permissions>.
 
 ## Contact and changes
