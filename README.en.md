@@ -21,7 +21,7 @@ Read several inboxes in one window. Switch from a combined inbox to a single acc
 
 Already installed? The app checks for updates at startup. To check manually, go to **Ustawienia → O programie**. Review the [license starting with version 0.13.0](LICENSE.txt) before updating.
 
-If version 0.12 closes during an update, download the latest installer from **Assets** and run it manually. First quit the app from the system tray too. Keep the existing installation and account data. The update installer log is at `%LOCALAPPDATA%\VelmontMail\update-install.log`.
+If version 0.12 closes during an update, download the latest installer from **Assets** and run it manually. First quit the app from the system tray too. Keep the existing installation and account data. Starting with 0.13.3, the app waits for the installer to confirm startup. If an update fails, look for `updater.log` and `update-install.log` in `%LOCALAPPDATA%\VelmontMail`.
 
 ## Find a message
 
