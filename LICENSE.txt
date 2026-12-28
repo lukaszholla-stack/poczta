@@ -1,0 +1,53 @@
+Licencja programu Velmont Mail by LukaHo dla Windows
+Wersja 1 z 28 grudnia 2026 r. · od wydania Velmont Mail 0.13.0
+
+1. Kto i w jakim zakresie może korzystać z programu
+
+Podmiot uprawniony do autorskiego kodu programu Velmont Mail by LukaHo, publikujący
+program na koncie lukaszholla-stack w serwisie GitHub, udziela osobie
+fizycznej bezpłatnej, niewyłącznej licencji na własny użytek prywatny.
+Licencja obowiązuje na całym świecie, na czas nieoznaczony.
+
+Możesz pobierać gotowy program, instalować go, uruchamiać, wyświetlać,
+przechowywać i aktualizować na swoich urządzeniach. Możesz wykonywać
+kopie niezbędne do tych czynności. Możesz udostępniać innym link do
+oficjalnego wydania.
+
+2. Kiedy potrzebujesz odrębnej zgody
+
+Korzystanie z programu przez firmę, w działalności gospodarczej lub
+zawodowej albo na potrzeby pracodawcy wymaga uprzedniej, odrębnej zgody
+uprawnionego. Sama możliwość podłączenia konta służbowego nie oznacza
+udzielenia takiej zgody. Warunki użycia firmowego ustala się osobno.
+
+3. Ochrona kodu
+
+Poza zakresem powyższej licencji i uprawnieniami wynikającymi z prawa
+bez odrębnej zgody uprawnionego nie wolno kopiować ani wykorzystywać
+w innych projektach autorskiego kodu źródłowego lub wynikowego Velmont Mail,
+w całości ani w chronionych fragmentach. Zakaz dotyczy także ich
+przerabiania, włączania do innych programów i publikowania.
+
+Licencja nie zezwala na rozpowszechnianie własnych kopii instalatora
+lub programu, udzielanie dalszych licencji ani sprzedaż programu
+w ramach własnego produktu. Publiczna dostępność instalatora i opisów
+na GitHubie nie oznacza udostępnienia kodu na licencji open source.
+
+4. Wyjątki i prawa użytkownika
+
+Licencja nie ogranicza praw, których nie można wyłączyć umową, w tym
+praw do sporządzenia niezbędnej kopii zapasowej, obserwowania i badania
+działania programu oraz uzyskania informacji potrzebnych do współdziałania
+programów na warunkach określonych w przepisach. Nie przyznaje wyłączności
+na pomysły, zasady działania ani niechronione elementy.
+
+Warunki te dotyczą własnego kodu Velmont Mail. Biblioteki i pozostałe składniki
+osób trzecich zachowują swoje licencje oraz wynikające z nich uprawnienia.
+W szczególności moduł mailcraft-pst jest używany na licencji MIT.
+Jej tekst i wskazanie autorów znajdują się w MailCraft-LICENSE.txt.
+
+Licencja nie zmienia praw do wiadomości, załączników ani danych użytkownika.
+Nie zmienia wstecznie zasad korzystania z wcześniej udostępnionych wersji.
+
+Oficjalne wydania i kontakt w sprawie licencji
+https://github.com/lukaszholla-stack/poczta
