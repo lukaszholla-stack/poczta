@@ -21,6 +21,8 @@ Read several inboxes in one window. Switch from a combined inbox to a single acc
 
 Already installed? The app checks for updates at startup. To check manually, go to **Ustawienia → O programie**. Review the [license starting with version 0.13.0](LICENSE.txt) before updating.
 
+If version 0.12 closes during an update, download the latest installer from **Assets** and run it manually. First quit the app from the system tray too. Keep the existing installation and account data. The update installer log is at `%LOCALAPPDATA%\VelmontMail\update-install.log`.
+
 ## Find a message
 
 Type part of the subject to filter the current list. Press **Enter** to search the mailbox. Try `od:alex` for the sender, `temat:invoice` for a subject or `po:2026-01-01` for a date. **Ctrl + K** opens the command menu.

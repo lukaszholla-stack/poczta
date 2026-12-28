@@ -21,6 +21,8 @@ Kilka skrzynek w jednym oknie, po polsku. Możesz czytać wszystkie odebrane wia
 
 Masz już Pocztę lub Velmont Mail? Przy uruchomieniu program sprawdza dostępność aktualizacji. Możesz też otworzyć **Ustawienia → O programie**. Przed aktualizacją zapoznaj się z [warunkami od wersji 0.13.0](LICENSE.txt).
 
+Jeśli wersja 0.12 zamyka się podczas aktualizacji, pobierz najnowszy instalator z **Assets** i uruchom go ręcznie. Zamknij wcześniej program także przy zegarze. Nie odinstalowuj go ani nie usuwaj danych skrzynek. Dziennik instalacji aktualizacji znajdziesz w `%LOCALAPPDATA%\VelmontMail\update-install.log`.
+
 ## Jak szybciej znaleźć wiadomość
 
 Wpisz fragment tematu w polu u góry. Naciśnij **Enter**, aby rozszerzyć wyszukiwanie na skrzynkę. Możesz też użyć filtrów, np. `od:pracownia`, `temat:zaproszenie` lub `po:2026-01-01`. Skrót **Ctrl + K** otwiera listę poleceń.
