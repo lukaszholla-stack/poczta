@@ -50,4 +50,4 @@ Licencja nie zmienia praw do wiadomości, załączników ani danych użytkownika
 Nie zmienia wstecznie zasad korzystania z wcześniej udostępnionych wersji.
 
 Oficjalne wydania i kontakt w sprawie licencji
-https://github.com/lukaszholla-stack/poczta
+https://github.com/lukaszholla-stack/velmont-mail

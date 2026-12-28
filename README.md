@@ -4,7 +4,7 @@
 
 Kilka skrzynek w jednym oknie, po polsku. Możesz czytać wszystkie odebrane wiadomości razem albo wybrać jedną skrzynkę i pracować w jej folderach. Na wyjazd pobierzesz wybrane listy z załącznikami, żeby mieć je pod ręką bez internetu.
 
-**[Pobierz instalator dla Windows x64](https://github.com/lukaszholla-stack/poczta/releases/latest)** · [Co nowego](https://github.com/lukaszholla-stack/poczta/releases) · [Prywatność](PRYWATNOSC.md) · [Licencja](LICENSE.txt)
+**[Pobierz instalator dla Windows x64](https://github.com/lukaszholla-stack/velmont-mail/releases/latest)** · [Co nowego](https://github.com/lukaszholla-stack/velmont-mail/releases) · [Prywatność](PRYWATNOSC.md) · [Licencja](LICENSE.txt)
 
 **Bezpłatnie do użytku prywatnego.** Korzystanie w firmie, w działalności zawodowej lub na potrzeby pracodawcy wymaga odrębnej zgody.
 
@@ -14,8 +14,8 @@ Kilka skrzynek w jednym oknie, po polsku. Możesz czytać wszystkie odebrane wia
 
 ## Pierwsze uruchomienie
 
-1. Na [stronie wydania](https://github.com/lukaszholla-stack/poczta/releases/latest) rozwiń **Assets** i pobierz plik z końcówką **x64-setup.exe**. Plik `latest.json` służy wyłącznie do aktualizacji.
-2. Sprawdź, czy instalator pochodzi z tego repozytorium. Windows może wyświetlić ostrzeżenie o nieznanym wydawcy. Instalator nie ma podpisu Authenticode. Podpis aktualizacji weryfikuje sama Poczta.
+1. Na [stronie wydania](https://github.com/lukaszholla-stack/velmont-mail/releases/latest) rozwiń **Assets** i pobierz plik z końcówką **x64-setup.exe**. Plik `latest.json` służy wyłącznie do aktualizacji.
+2. Sprawdź, czy instalator pochodzi z tego repozytorium. Windows może wyświetlić ostrzeżenie o nieznanym wydawcy. Instalator nie ma podpisu Authenticode. Podpis aktualizacji weryfikuje Velmont Mail.
 3. Uruchom instalator i otwórz **Pocztę** z menu Start. Kliknij dostawcę lub **Inna skrzynka**. Podaj adres i nazwę, którą zobaczysz tylko u siebie, np. „Dom”. Nazwę nadawcy dla odbiorców ustawiasz osobno.
 4. Zaloguj się zgodnie z instrukcją dostawcy. Przy włączonej weryfikacji dwuetapowej może być potrzebne hasło aplikacji. Jeśli Poczta nie znajdzie serwerów, wpisz ustawienia IMAP i SMTP w **Więcej ustawień**.
 

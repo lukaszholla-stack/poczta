@@ -4,7 +4,7 @@
 
 Read several inboxes in one window. Switch from a combined inbox to a single account and its folders, or download selected messages and attachments before a trip. **The application interface is in Polish.** Polish menu labels below match what you will see on screen.
 
-**[Download for Windows x64](https://github.com/lukaszholla-stack/poczta/releases/latest)** · [Release history](https://github.com/lukaszholla-stack/poczta/releases) · [Privacy](PRYWATNOSC.md) · [License](LICENSE.txt)
+**[Download for Windows x64](https://github.com/lukaszholla-stack/velmont-mail/releases/latest)** · [Release history](https://github.com/lukaszholla-stack/velmont-mail/releases) · [Privacy](PRYWATNOSC.md) · [License](LICENSE.txt)
 
 **Free for personal use only.** Business use, professional use and use on behalf of an employer require separate permission.
 
@@ -14,7 +14,7 @@ Read several inboxes in one window. Switch from a combined inbox to a single acc
 
 ## Install and connect an account
 
-1. Open the [latest release](https://github.com/lukaszholla-stack/poczta/releases/latest). Under **Assets**, download the file ending in **x64-setup.exe**. The app uses `latest.json` for updates.
+1. Open the [latest release](https://github.com/lukaszholla-stack/velmont-mail/releases/latest). Under **Assets**, download the file ending in **x64-setup.exe**. The app uses `latest.json` for updates.
 2. Check that the installer came from this repository. Windows may show an unknown publisher warning because the installer does not have an Authenticode signature. The built-in updater verifies update signatures separately.
 3. Run the installer and open the app from Start. Choose a provider or **Inna skrzynka** for another account. Enter your email address and a private label for the account. You can set your outgoing sender name separately.
 4. Follow your provider's sign-in instructions. Some providers require an app password when two-step verification is enabled. If automatic setup fails, enter your IMAP and SMTP settings under **Więcej ustawień**.
