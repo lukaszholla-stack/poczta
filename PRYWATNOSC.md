@@ -22,6 +22,7 @@ Program prosi tylko o to, czego używasz:
 
 - **Gmail** (`https://mail.google.com/`): czytanie, wysyłanie, przenoszenie i oznaczanie wiadomości w programie.
 - **Kalendarz** (`calendar.events`): pokazywanie, dodawanie, zmienianie i usuwanie wydarzeń, które wybierzesz.
+- **Zdjęcie i adres konta** (`userinfo.profile`, `userinfo.email`): zdjęcie konta jako ikona skrzynki, gdy logujesz się przez Google albo sam klikniesz „Pobierz zdjęcie konta”. W przypadku Microsoftu program prosi o `User.Read` i pobiera tylko zdjęcie.
 - **Kontakty, tylko odczyt** (`contacts.readonly`, `contacts.other.readonly`): zdjęcia nadawców przy wiadomościach.
 - **Książka adresowa** wymaga osobnej zgody na odczyt adresu konta (`userinfo.email`) i dostęp do kontaktów (`contacts`). Program pobiera kontakty do podpowiedzi i zapisuje na koncie wpisy, które dodasz lub zmienisz. Nie usuwa kontaktów z serwera.
 
@@ -71,6 +72,7 @@ The program asks only for what you use:
 
 - **Gmail** (`https://mail.google.com/`): reading, sending, moving and labelling messages in the program.
 - **Calendar** (`calendar.events`): showing, adding, changing and deleting events you choose.
+- **Account photo and address** (`userinfo.profile`, `userinfo.email`): the account photo as the mailbox icon, when you sign in with Google or click to fetch it. For Microsoft the program asks for `User.Read` and downloads only the photo.
 - **Contacts, read only** (`contacts.readonly`, `contacts.other.readonly`): sender photos next to messages.
 - **Address book** requests separate consent for your account email (`userinfo.email`) and contacts (`contacts`). The app downloads contacts for suggestions and writes entries you create or edit. It does not delete contacts on the server.
 
